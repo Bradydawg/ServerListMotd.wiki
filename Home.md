@@ -1,4 +1,5 @@
-# ServerListMOTD - Set an MOTD as well as your playercount message!
+# Welcome to the ServerListMOTD Wiki!
+ 
 
 **ServerListMOTD Latest Version: - [![version](https://img.shields.io/github/v/release/Bradydawg/ServerListMotd)](https://github.com/Bradydawg/ServerListMotd/releases/tag/v2.1.6)**
 
